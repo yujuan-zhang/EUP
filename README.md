@@ -1,6 +1,10 @@
 # EUP: protein ubiquitination site prediction
 
-Flask web app behind https://eup.stoichioomics.com.
+Code for the paper:
+
+> Junhao Liu, Zeyu Luo, Rui Wang, Xin Li, Yawen Sun, Zongqing Chen, Yu-Juan Zhang. **EUP: Enhanced cross-species prediction of ubiquitination sites via a conditional variational autoencoder network based on ESM2.** *PLOS Computational Biology* 21(7): e1013268 (2025). https://doi.org/10.1371/journal.pcbi.1013268
+
+This repo is the Flask web app behind https://eup.stoichioomics.com.
 
 ## Setup
 
