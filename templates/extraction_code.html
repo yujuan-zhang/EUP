@@ -1,0 +1,176 @@
+{#<!DOCTYPE html>#}
+{#<html lang="en">#}
+{#<head>#}
+{#    <meta charset="UTF-8">#}
+{#    <title>Your Extraction Code</title>#}
+{#</head>#}
+{#<body>#}
+{#    <h1>Your Extraction Code</h1>#}
+{#    <p>Your file is being processed. Your extraction code is: <strong>{{ code }}</strong></p>#}
+{#    <p>Please keep this code safe. You will need it to check the status of your file processing or to download your files once they are ready.</p>#}
+{##}
+{#    <form action="{{ url_for('upload.check_status') }}" method="post">#}
+{#        <input type="hidden" name="extraction_code" value="{{ code }}">#}
+{#        <input type="submit" value="Check Status / Download">#}
+{#    </form>#}
+{#</body>#}
+{#</html>#}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Your Extraction Code</title>
+	<!-- Meta tag Keywords -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta charset="UTF-8" />
+	<meta name="keywords" content="" />
+	<script>
+		addEventListener("load", function () {
+			setTimeout(hideURLbar, 0);
+		}, false);
+
+		function hideURLbar() {
+			window.scrollTo(0, 1);
+		}
+        const code = "{{ code }}";
+    function pollProgress() {
+        fetch(`/progress_api?code=${code}`)
+            .then(res => res.json())
+            .then(data => {
+                const bar = document.getElementById("progress-bar");
+                bar.style.width = data.progress + "%";
+                bar.innerText = data.progress + "%";
+                if (data.progress >= 100) {
+                    document.getElementById("check-status-form").submit();
+                } else {
+                    setTimeout(pollProgress, 2000);
+                }
+            });
+    }
+    document.addEventListener("DOMContentLoaded", pollProgress);
+	</script>
+	<!-- //Meta tag Keywords -->
+
+	<!-- Custom-Files -->
+	<link rel="stylesheet" href="static/css/bootstrap.css">
+	<!-- Bootstrap-Core-CSS -->
+	<link rel="stylesheet" href="static/css/style.css" type="text/css" media="all" />
+	<!-- Style-CSS -->
+	<link href="static/css/font-awesome.min.css" rel="stylesheet">
+	<!-- Font-Awesome-Icons-CSS -->
+	<!-- //Custom-Files -->
+
+	<!-- Web-Fonts -->
+	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Mukta:200,300,400,500,600,700,800&amp;subset=devanagari,latin-ext" rel="stylesheet">
+	<!-- //Web-Fonts -->
+</head>
+<body>
+<!-- main -->
+	<div>
+		<!-- top header -->
+		<header>
+<div class="top-bar py-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-5 col-lg-6 col-md-8 top-social-agile text-lg-left text-center">
+                <div class="row">
+                    <div class="col-12 header-top_w3layouts">
+                        <p class="text-bl mb-0 d-inline-block" style="white-space: nowrap;">
+                            <span class="fa fa-map-marker mr-2"></span>Chongqing, China
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+		</header>
+		<!-- //top header -->
+
+		<!-- second header -->
+		<div class="main-top">
+			<div class="container">
+				<div class="header d-md-flex justify-content-between align-items-center py-3">
+					<!-- logo -->
+					<div id="logo">
+						<h1>
+							<a href="#">
+								<span class="logo-sp">EUP</span>
+							</a>
+						</h1>
+					</div>
+					<!-- //logo -->
+					<!-- nav -->
+					<div class="nav_w3ls">
+						<nav>
+							<label for="drop" class="toggle">Menu</label>
+							<input type="checkbox" id="drop" />
+							<ul class="menu">
+								<li><a href="{{ url_for('home') }}">Home</a></li>
+								<li class="mx-lg-4 mx-md-3 my-md-0 my-2"> <a href="{{ url_for('Instruction') }}">Instruction</a></li>
+{#								<li><a href="{{ url_for('Data') }}">Data</a></li>#}
+								<li class="mx-lg-4 mx-md-3 my-md-0 my-2">
+									<!-- First Tier Drop Down -->
+									<label for="drop-2" class="toggle toogle-2">Dropdown <span class="fa fa-angle-down" aria-hidden="true"></span>
+									</label>
+									<a href="#" class="active">Tools <span class="fa fa-angle-down" aria-hidden="true"></span></a>
+									<input type="checkbox" id="drop-2" />
+									<ul>
+{#	                                    <li><a href="#services" class="drop-text">E-mail</a></li>#}
+										<li><a href="{{ url_for('upload.upload') }}" class="drop-text">Online Upload Analyze</a></li>
+                                        <li><a href="{{ url_for('shap_upload.upload_file') }}" class="drop-text">SHAP visualization</a></li>
+									</ul>
+								</li>
+								<li><a href="{{ url_for('Contact') }}" >Contact Us</a></li>
+							</ul>
+						</nav>
+					</div>
+					<!-- //nav -->
+				</div>
+			</div>
+		</div>
+	</div>
+	<!-- //main -->
+    <!-- banner -->
+    <div class="main-banner-2">
+
+    </div>
+    <!-- //banner -->
+
+	<!-- page details -->
+	<div class="breadcrumb-agile py-1">
+		<ol class="breadcrumb m-0">
+			<li class="breadcrumb-item">
+				<a href="index.html">Home</a>
+			</li>
+			<li class="breadcrumb-item active" aria-current="page">Results</li>
+		</ol>
+	</div>
+	<!-- //page details -->
+    <h2>Your file is being processed</h2>
+    <br><br>
+    <h5>Your extraction code is: <strong>{{ code }}</strong></h5>
+    <br><br>
+    <h5>Please keep this code safe. You will need it to check the status of your file processing or to download your files once they are ready.</h5>
+
+    <h2>Check File Status or Download</h2>
+{#    <form action="{{ url_for('upload.check_status') }}" method="post">#}
+{#        <label for="extraction_code">Enter your extraction code:</label>#}
+{#        <input type="text" id="extraction_code" name="extraction_code" required>#}
+{#        <input type="submit" value="Check Status">#}
+{#    </form>#}
+    <form id="check-status-form" action="{{ url_for('upload.check_status') }}" method="post">
+        <label for="extraction_code">Enter your extraction code:</label>
+        <input type="text" id="extraction_code" name="extraction_code" required>
+        <input type="submit" value="Check Status">
+{#    <input type="hidden" name="extraction_code" value="{{ code }}">#}
+</form>
+<div class="progress mt-4">
+    <div id="progress-bar" class="progress-bar progress-bar-striped progress-bar-animated"
+         role="progressbar" style="width: 0%">0%</div>
+</div>
+</body>
+</html>

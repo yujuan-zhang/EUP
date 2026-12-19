@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.idea/
+.DS_Store
+
+# Secrets
+.secret_key
+.env
+
+# Large public model (download separately, see README)
+model/ESM2_3B/*
+model/ESM2_3B_2/
+!model/ESM2_3B/.gitkeep
+
+# Runtime / user data
+data/*
+uploads/*
+upload/*
+logs/*
+!data/.gitkeep
+!uploads/.gitkeep
+!upload/.gitkeep
+!logs/.gitkeep
+
+# Trained model weights (kept out of the public repo for now)
+*.pth

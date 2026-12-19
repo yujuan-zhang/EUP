@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+	<title>Instruction</title>
+	<!-- Meta tag Keywords -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta charset="UTF-8" />
+	<meta name="keywords" content="" />
+	<script>
+		addEventListener("load", function () {
+			setTimeout(hideURLbar, 0);
+		}, false);
+	
+		function hideURLbar() {
+			window.scrollTo(0, 1);
+		}
+	</script>
+	<!--// Meta tag Keywords -->
+
+	<!-- Custom-Files -->
+	<link rel="stylesheet" href="static/css/bootstrap.css">
+    <link rel="icon" href="static/images/photo.ico" type="image/x-icon">
+	<!-- Bootstrap-Core-CSS -->
+	<link rel="stylesheet" href="static/css/style.css" type="text/css" media="all" />
+	<!-- Style-CSS -->
+	<link href="static/css/font-awesome.min.css" rel="stylesheet">
+	<!-- Font-Awesome-Icons-CSS -->
+	<!-- //Custom-Files -->
+
+	<!-- Web-Fonts -->
+	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Mukta:200,300,400,500,600,700,800&amp;subset=devanagari,latin-ext" rel="stylesheet">
+	<!-- //Web-Fonts -->
+</head>
+
+<body>
+	<!-- main -->
+	<div id="home">
+		<!-- top header -->
+		 <header>
+<div class="top-bar py-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-5 col-lg-6 col-md-8 top-social-agile text-lg-left text-center">
+                <div class="row">
+                    <div class="col-12 header-top_w3layouts">
+                        <p class="text-bl mb-0 d-inline-block" style="white-space: nowrap;">
+                            <span class="fa fa-map-marker mr-2"></span>Chongqing, China
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+		</header>
+		<!-- //top header -->
+
+		<!-- second header -->
+		<div class="main-top">
+			<div class="container">
+				<div class="header d-md-flex justify-content-between align-items-center py-3">
+					<!-- logo -->
+					<div id="logo">
+						<h1>
+							<a href="#">
+								<span class="logo-sp">EUP</span>
+							</a>
+						</h1>
+					</div>
+					<!-- //logo -->
+					<!-- nav -->
+					<div class="nav_w3ls">
+						<nav>
+							<label for="drop" class="toggle">Menu</label>
+							<input type="checkbox" id="drop" />
+							<ul class="menu">
+								<li><a href="{{ url_for('home') }}">Home</a></li>
+								<li class="mx-lg-4 mx-md-3 my-md-0 my-2"> <a href="{{ url_for('Instruction') }}"  class="active">Instruction</a></li>
+{#								<li><a href="{{ url_for('Data') }}">Data</a></li>#}
+								<li class="mx-lg-4 mx-md-3 my-md-0 my-2">
+									<!-- First Tier Drop Down -->
+									<label for="drop-2" class="toggle toogle-2">Dropdown <span class="fa fa-angle-down" aria-hidden="true"></span>
+									</label>
+									<a href="#">Tools <span class="fa fa-angle-down" aria-hidden="true"></span></a>
+									<input type="checkbox" id="drop-2" />
+									<ul>
+{#										<li><a href="#services" class="drop-text">E-mail</a></li>#}
+										<li><a href="{{ url_for('upload.upload') }}" class="drop-text">Online Upload Analyze</a></li>
+                                        <li><a href="{{ url_for('shap_upload.upload_file') }}" class="drop-text">SHAP visualization</a></li>
+{#										<li><a href="single.html" class="drop-text">Blog Details</a></li>#}
+{#										<li><a href="#why" class="drop-text">What We do</a></li>#}
+{#										<li><a href="#team" class="drop-text">Our Doctors</a></li>#}
+									</ul>
+								</li>
+								<li><a href="{{ url_for('Contact') }}">Contact Us</a></li>
+							</ul>
+						</nav>
+					</div>
+					<!-- //nav -->
+				</div>
+			</div>
+		</div>
+		<!-- //second header -->
+	</div>
+	<!-- //main -->
+    <!-- banner -->
+    <div class="main-banner-2">
+
+    </div>
+    <!-- //banner -->
+
+	<!-- page details -->
+	<div class="breadcrumb-agile py-1">
+		<ol class="breadcrumb m-0">
+			<li class="breadcrumb-item">
+				<a href="{{ url_for('home') }}">Home</a>
+			</li>
+			<li class="breadcrumb-item active" aria-current="page">Instruction</li>
+		</ol>
+	</div>
+	<!-- //page details -->
+
+
+	<!-- about  -->
+	<section class="about py-5">
+		<div class="container py-xl-5 py-lg-3">
+			<div class="title-section mb-md-5 mb-4">
+				<h3 class="w3ls-title text-uppercase text-bl font-weight-bold">brief description of this work</h3>
+			</div>
+
+			<div class="row">
+				<div class="col-lg-6 agileits_works-grid">
+					<div class="wthree-bottom">
+                        <h6 class="subheading-w3ls text-uppercase text-bl mb-4">How to use online analysis tools</h6>
+                        <p style="color: black;">This online analysis model is based on the feature representation of lysine sites extracted from ESM2, which has been used to construct a cVAE_ResDNN model for ubi-prediction. Users can submit protein sequences to this online prediction tool, and can get the ubi-prediction outcomes.</p>
+                        <br><br>
+                        <h4>1. Using the Online Upload Analyze Service (for ubi-prediction)</h4>
+                        <br>
+                        <p style="color: black;">Step 1: Users need to log in to "https://eup.aibtit.com/upload" to use this service.</p>
+                        <br>
+                        <p style="color: black;">Step 2: Users need to provide the protein sequence in FASTA format for testing (for example data, please see the "Download Example Data" on this page).</p>
+                        <br>
+                        <p style="color: black;">Step 3: After submitting, users will receive an extraction code and can check the processing status of their test file.</p>
+                        <br>
+                        <p style="color: black;">Step 4: Once the processing is complete with the extraction code, users can download the results in an Excel spreadsheet and visualization images of ubiquitination sites.</p>
+                        <br><br>
+                        <h4>2. Using the SHAP Visualization Service (for model interpretation)</h4>
+                        <br>
+                        <p style="color: black;">Step 1: Users need to log in to "https://eup.aibtit.com/shap_upload" to use this service.</p>
+                        <br>
+                        <p style="color: black;">Step 2: Users need to upload the result Excel file from the Online Upload Analyze service (containing 2560 features) in the required format (for example data, please see the "Download Example Data" on this page).</p>
+                        <br>
+                        <p style="color: black;">Step 3: After submitting, users will receive an extraction code and can check the processing status of their test file.</p>
+                        <br>
+                        <p style="color: black;">Step 4: Once the processing is complete with the extraction code, users can download the SHAP visualization images for feature interpretation and further analysis.</p>
+					</div>
+				</div>
+                <div class="col-lg-6 regstr-r-w3-agileits mt-lg-0 mt-5">
+{#                    <h4 class="contact-title text-bl mb-sm-4 mb-3">流程图</h4>#}
+                    <div class="col-md-4 gal-img">
+                         <br><br><br><br><br>
+						<a href="#gal1" title="Be Clinic"><img src="static/images/Figure1.png" class="img-fluid"></a>
+					</div>
+                </div>
+				<div class="col-lg-6 agileits_works-grid1 mt-lg-0 mt-sm-5 mt-4">
+					<img src="images/blog1.jpg" alt="" class="img-fluid" />
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- //about -->
+
+    <!-- about  -->
+	<section class="about py-5">
+		<div class="container py-xl-5 py-lg-3">
+			<div class="title-section mb-md-5 mb-4">
+				<h3 class="w3ls-title text-uppercase text-bl font-weight-bold">About other works</h3>
+			</div>
+			<div class="row">
+				<div class="col-lg-6 agileits_works-grid">
+					<div class="wthree-bottom">
+						<h6 class="subheading-w3ls text-uppercase text-bl mb-4">Code and References Related to Its Work</h6>
+						<p style="color: black;">If you are interested in protein subcellular localization prediction and model interpretability, you can refer to our previous work as follows:</p>
+                        <br>
+                        <p style="color: black;">Zeyu Luo, Rui Wang, Yawen Sun, Junhao Liu, Zongqing Chen, Yu-Juan Zhang, "Interpretable feature extraction and dimensionality reduction in ESM2 for protein localization prediction," published in Briefings in Bioinformatics, Volume 25, Issue 2, March 2024, article bbad534. The DOI for this publication is https://doi.org/10.1093/bib/bbad534.</p>
+                        <br>
+                        <p style="color: black;">We have also published many details related to this work on our GitHub repository, which you can access at https://github.com/yujuan-zhang/feature-representation-for-LLMs.</p>
+					</div>
+				</div>
+
+                <div class="col-lg-6 regstr-r-w3-agileits mt-lg-0 mt-5">
+{#                    <h4 class="contact-title text-bl mb-sm-4 mb-3">流程图</h4>#}
+                     <div class="col-md-4 gal-img">
+                         <br><br><br><br><br>
+						<a href="#gal1" title="Be Clinic"><img src="static/images/3.png" class="img-fluid"></a>
+					</div>
+                </div>
+			</div>
+		</div>
+	</section>
+	<!-- //about -->
+
+
+	<!-- footer -->
+{#	<footer class="py-5">#}
+{#		<div class="container py-xl-5 py-lg-3">#}
+{#			<div class="row">#}
+{#				<div class="col-lg-7 w3l-footer">#}
+{#					<!-- logo -->#}
+{#					<div class="logo2">#}
+{#						<h2>#}
+{#							<a href="index.html">#}
+{#								<span class="fa fa-user-md mr-2"></span>#}
+{#								<span class="logo-sp">Be</span> Clinic#}
+{#							</a>#}
+{#						</h2>#}
+{#					</div>#}
+{#					<!-- //logo -->#}
+{#					<p class="mt-4 text-li">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque#}
+{#						laudantium, totam rem#}
+{#						aperiam,#}
+{#						eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>#}
+{#					<ul class="list-unstyled list-styles mt-lg-5 mt-4">#}
+{#						<li>#}
+{#							<p class="text-li"><span class="fa fa-location-arrow mr-2"></span>Morris Park, New York</p>#}
+{#						</li>#}
+{#						<li class="my-3">#}
+{#							<p class="text-li"><span class="fa fa-phone mr-2"></span>1234567890</p>#}
+{#						</li>#}
+{#						<li>#}
+{#							<a href="mailto:info@example.com" class="text-wh"><span class="fa fa-envelope-open mr-2"></span>mail@example.com</a>#}
+{#						</li>#}
+{#					</ul>#}
+{#				</div>#}
+{#				<div class="col-lg-5 w3l-footer mt-lg-0 mt-5">#}
+{#					<h3 class="mb-sm-4 mb-3 text-wh">Partners</h3>#}
+{#					<ul class="list-unstyled list-part text-wh pt-lg-3">#}
+{#						<li><span class="fa fa-500px" aria-hidden="true"></span></li>#}
+{#						<li class="mx-4"><span class="fa fa-gg" aria-hidden="true"></span></li>#}
+{#						<li><span class="fa fa-lastfm" aria-hidden="true"></span></li>#}
+{#						<li class="mx-4"><span class="fa fa-openid" aria-hidden="true"></span></li>#}
+{#						<li><span class="fa fa-angellist" aria-hidden="true"></span></li>#}
+{#					</ul>#}
+{#					<div class="n-right-w3ls mt-5 pt-lg-4">#}
+{#						<h3 class="mb-sm-4 mb-3 text-wh">Newsletter</h3>#}
+{#						<form action="#" method="post">#}
+{#							<div class="row pt-2">#}
+{#								<div class="col-8 form-group">#}
+{#									<input class="form-control" type="email" name="Email" placeholder="Email Address" required="">#}
+{#								</div>#}
+{#								<div class="col-4 form-group p-sm-0 pl-0">#}
+{#									<button class="form-control submit btn font-weight-bold" type="submit">Subscribe</button>#}
+{#								</div>#}
+{#							</div>#}
+{#						</form>#}
+{#					</div>#}
+{#				</div>#}
+{#			</div>#}
+{#		</div>#}
+{#	</footer>#}
+	<!-- //footer -->
+
+	<!-- footer bottom -->
+	<!-- copyright -->
+	<div class="copy-w3pvt">
+		<div class="container py-3">
+			<div class="row">
+				<div class="col-lg-7 w3ls_footer_grid1_left text-lg-left text-center">
+					<p> ESM2 Ubiquitination Prediction.</p>
+				</div>
+				<div class="col-lg-5 w3ls_footer_grid_left1_pos text-lg-right text-center mt-lg-0 mt-2">
+{#					<ul>#}
+{#						<li>#}
+{#							<a href="#" class="facebook">#}
+{#								<span class="fa fa-facebook-f mr-2"></span>Facebook</a>#}
+{#						</li>#}
+{#						<li class="mx-3">#}
+{#							<a href="#" class="twitter">#}
+{#								<span class="fa fa-twitter mr-2"></span>Twitter</a>#}
+{#						</li>#}
+{#						<li>#}
+{#							<a href="#" class="google">#}
+{#								<span class="fa fa-google-plus mr-2"></span>Google Plus</a>#}
+{#						</li>#}
+{#					</ul>#}
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+	<!-- //copyright -->
+	<!-- //footer bottom -->
+	<!-- move top icon -->
+	<a href="#home" class="move-top text-center"></a>
+	<!-- //move top icon -->
+
+</body>
+
+</html>

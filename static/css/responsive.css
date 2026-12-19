@@ -1,0 +1,75 @@
+@media only screen and (max-width: 2000px) {
+
+}
+
+
+
+@media only screen and (min-width: 992px) {
+.container, .container-lg, .container-md, .container-sm, .container-xl {
+  max-width: 1048px !important;
+}
+}
+
+@media only screen and (min-width: 1200px) {
+	.container, .container-lg, .container-md, .container-sm, .container-xl {
+	  max-width: 1275px !important;
+	}
+}
+
+@media only screen and (max-width: 1199px) {
+
+}
+
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+
+}
+
+
+
+
+@media only screen and (max-width: 991px) {
+
+}
+
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+
+}
+
+@media only screen and (min-width: 768px) {
+
+}
+
+@media only screen and (max-width: 767px) {
+
+}
+@media only screen and (min-width: 600px) and (max-width: 767px){
+
+}
+
+@media only screen and (min-width: 601px) {
+
+}
+
+@media only screen and (max-width: 600px) {
+
+}
+
+@media only screen and (min-width: 480px) and (max-width: 600px){
+
+}
+
+@media only screen and (min-width: 481px) {
+
+}
+
+@media only screen and (max-width: 480px) {
+
+}
+
+@media only screen and (min-width: 218px) and (max-width: 480px){
+
+}
+
+@media only screen and (max-device-width: 218px) and (max-device-height: 281px) {
+
+}

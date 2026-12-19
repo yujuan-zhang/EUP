@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>SHAP Visualization Result</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta charset="UTF-8" />
+	<meta name="keywords" content="" />
+	<script>
+		addEventListener("load", function () {
+			setTimeout(hideURLbar, 0);
+		}, false);
+
+		function hideURLbar() {
+			window.scrollTo(0, 1);
+		}
+	</script>
+	<!--// Meta tag Keywords -->
+
+	<!-- Custom-Files -->
+	<link rel="stylesheet" href="static/css/bootstrap.css">
+    <link rel="icon" href="static/images/photo.ico" type="image/x-icon">
+	<!-- Bootstrap-Core-CSS -->
+	<link rel="stylesheet" href="static/css/style.css" type="text/css" media="all" />
+	<!-- Style-CSS -->
+	<link href="static/scss/font-awesome.min.css" rel="stylesheet">
+	<!-- Font-Awesome-Icons-CSS -->
+	<!-- //Custom-Files -->
+
+	<!-- Web-Fonts -->
+	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Mukta:200,300,400,500,600,700,800&amp;subset=devanagari,latin-ext" rel="stylesheet">
+	<!-- //Web-Fonts -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" type="text/css" media="all" />
+    <link href="{{ url_for('static', filename='css/font-awesome.min.css') }}" rel="stylesheet">
+</head>
+<body>
+	<!-- main -->
+	<div id="home">
+		<!-- top header -->
+		<header>
+<div class="top-bar py-3">
+    <div class="container">
+        <div class="row">
+            <div class="col-xl-5 col-lg-6 col-md-8 top-social-agile text-lg-left text-center">
+                <div class="row">
+                    <div class="col-12 header-top_w3layouts">
+                        <p class="text-bl mb-0 d-inline-block" style="white-space: nowrap;">
+                            <span class="fa fa-map-marker mr-2"></span>Chongqing, China
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+		</header>
+		<!-- //top header -->
+
+		<!-- second header -->
+		<div class="main-top">
+			<div class="container">
+				<div class="header d-md-flex justify-content-between align-items-center py-3">
+					<!-- logo -->
+					<div id="logo">
+						<h1>
+							<a href="#">
+								<span class="logo-sp">EUP</span>
+							</a>
+						</h1>
+					</div>
+					<!-- //logo -->
+					<!-- nav -->
+					<div class="nav_w3ls">
+						<nav>
+							<label for="drop" class="toggle">Menu</label>
+							<input type="checkbox" id="drop" />
+							<ul class="menu">
+								<li><a href="{{ url_for('home') }}">Home</a></li>
+								<li class="mx-lg-4 mx-md-3 my-md-0 my-2"> <a href="{{ url_for('Instruction') }}">Instruction</a></li>
+{#								<li><a href="{{ url_for('Data') }}">Data</a></li>#}
+								<li class="mx-lg-4 mx-md-3 my-md-0 my-2">
+									<!-- First Tier Drop Down -->
+									<label for="drop-2" class="toggle toogle-2">Dropdown <span class="fa fa-angle-down" aria-hidden="true"></span>
+									</label>
+									<a href="#" class="active">Tools <span class="fa fa-angle-down" aria-hidden="true"></span></a>
+									<input type="checkbox" id="drop-2" />
+									<ul>
+{#	                                    <li><a href="#services" class="drop-text">E-mail</a></li>#}
+										<li><a href="{{ url_for('upload.upload') }}" class="drop-text">Online Upload Analyze</a></li>
+                                        <li><a href="{{ url_for('shap_upload.upload_file') }}" class="drop-text">SHAP visualization</a></li>
+									</ul>
+								</li>
+								<li><a href="{{ url_for('Contact') }}" >Contact Us</a></li>
+							</ul>
+						</nav>
+					</div>
+					<!-- //nav -->
+				</div>
+			</div>
+		</div>
+		<!-- //second header -->
+	</div>
+	<!-- //main -->
+    <!-- banner -->
+    <div class="main-banner-2">
+    </div>
+    <!-- //banner -->
+
+	<!-- page details -->
+	<div class="breadcrumb-agile py-1">
+		<ol class="breadcrumb m-0">
+			<li class="breadcrumb-item">
+				<a href="{{ url_for('home') }}">Home</a>
+			</li>
+			<li class="breadcrumb-item active" aria-current="page">SHAP Visualization</li>
+		</ol>
+	</div>
+	<!-- //page details -->
+<div class="contact-w3l py-5" id="contact">
+    <div class="container py-xl-5 py-lg-3">
+        <div class="title-section mb-sm-5 mb-4">
+            <h3 class="w3ls-title text-uppercase text-bl font-weight-bold">SHAP Visualization</h3>
+        </div>
+
+{#        <div class="row pt-md-0">#}
+{#            <!-- 左边的按钮 -->#}
+{#            <div class="col-lg-6 contact-agileits-w3layouts">#}
+{#                    <h5 class="font-weight-light text-bl">Your analysis was completed. You can download the results by clicking the button below.</h5>#}
+{#                    <br>#}
+{#                    <a href="{{ url_for('shap_upload.download_shap', filename=output_filename) }}" class="button btn text-uppercase" style="background-color: orangered; color: white; text-decoration: none; display: inline-block; padding: 8px 16px;">Download SHAP Visualization</a>#}
+{##}
+{#            </div>#}
+{##}
+{#            <!-- 右边的图像展示 -->#}
+{#            <div class="col-lg-6">#}
+{#                    <h5 class="font-weight-light text-bl"><strong>SHAP Visualization:</strong></h5>#}
+{#                    <br>#}
+{#                    <!-- 显示图像 -->#}
+{#                    <img src="{{ url_for('shap_upload.download_shap', filename=output_filename) }}" alt="Ubiquitination Visualization" style="max-width: 160%; height: auto; border: 1px solid #ddd; padding: 5px; background-color: white;">#}
+{#                    <!-- 打印传递的 filename -->#}
+{#            </div>#}
+{#        </div>#}
+        <div class="container py-5">
+    <h2 class="text-center mb-5 font-weight-bold">Processing Status</h2>
+
+    <div class="row justify-content-center">
+        <!-- 下载按钮部分：在上面 -->
+        <div class="col-lg-6 text-center mb-4">
+            <p class="text-muted">Your analysis is complete. Click the button below to download the SHAP result.</p>
+            <a href="{{ url_for('shap_upload.download_shap', filename=output_filename) }}"
+               class="button btn text-uppercase"
+               style="background-color: orangered; color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px;">
+               Download SHAP Visualization
+            </a>
+        </div>
+
+        <!-- 图像展示部分：在下面 -->
+        <div class="col-lg-10 text-center">
+            <h5 class="font-weight-light mb-3">SHAP Visualization</h5>
+            <img src="{{ url_for('shap_upload.download_shap', filename=output_filename) }}"
+                 alt="SHAP Result"
+                 class="img-fluid rounded shadow"
+                 style="max-width: 100%; height: auto;">
+        </div>
+    </div>
+</div>
+    </div>
+</div>
+
+
+
+</body>
+</html>
+
+

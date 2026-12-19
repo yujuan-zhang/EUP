@@ -1,0 +1,305 @@
+{##}
+{#    <title>网站标题</title>#}
+{#    <link rel="icon" href="路径/到/你的图标文件.ico" type="image/x-icon">#}
+{#    <!-- 如果使用的是其他图片格式如 PNG，可以这样写：-->#}
+{#    <link rel="icon" href="路径/到/你的图标文件.png" type="image/png">#}
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="hosting themes, web hosting themes, whmcs templates, whmcs themes, supersite Themes, resellerclub supersite themes">
+    <meta name="description" content="Buy a hosting themes, web hosting themes, whmcs templates, whmcs themes, supersite Themes, resellerclub supersite themes">
+    <meta name="author" content="RedCheap Theme">
+    <title>EUP</title>
+
+    
+    
+    <link rel="stylesheet" type="text/css" href="static/css/style1.css" id="style">
+    <link rel="icon" href="static/images/photo.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="static/css/default1.css">
+    <link rel="stylesheet" type="text/css" href="static/css/style1.css" media="screen" data-name="color">
+    <link rel="stylesheet" href="static/css/style1.css" data-name="mode">
+    <link rel="stylesheet" type="text/css" href="static/css/responsive1.css">
+    <link rel="stylesheet" href="static/css/wide1.css" data-name="layout">
+      <title>Home</title>
+	<!-- Meta tag Keywords -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta charset="UTF-8" />
+	<meta name="keywords" content="" />
+	<script>
+		addEventListener("load", function () {
+			setTimeout(hideURLbar, 0);
+		}, false);
+
+		function hideURLbar() {
+			window.scrollTo(0, 1);
+		}
+	</script>
+	<!--// Meta tag Keywords -->
+
+	<!-- Custom-Files -->
+	<link rel="stylesheet" href="static/css/bootstrap.css">
+	<!-- Bootstrap-Core-CSS -->
+	<link href="static/css/css_slider.css" type="text/css" rel="stylesheet" media="all">
+	<!-- banner slider -->
+	<link rel="stylesheet" href="static/css/style.css" type="text/css" media="all" />
+	<!-- Style-CSS -->
+	<link href="static/css/font-awesome.min.css" rel="stylesheet">
+	<!-- Font-Awesome-Icons-CSS -->
+	<!-- //Custom-Files -->
+
+	<!-- Web-Fonts -->
+	<link href="https://fonts.googleapis.com/css?family=Quicksand:300,400,500,700" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css?family=Mukta:200,300,400,500,600,700,800&amp;subset=devanagari,latin-ext" rel="stylesheet">
+	<!-- //Web-Fonts -->
+  </head>
+  <body>
+  <header>
+
+			<div class="top-bar py-3">
+				<div class="container">
+					<div class="row">
+						<div class="col-xl-5 col-lg-6 col-md-8 top-social-agile text-lg-left text-center">
+							<div class="row">
+								<div class="col-4 header-top_w3layouts">
+									<p class="text-bl">
+										<span class="fa fa-map-marker mr-2"></span>Chongqing, China
+									</p>
+								</div>
+							</div>
+						</div>
+						<div class="col-xl-7 col-lg-6 col-md-4 top-social-agile text-md-right text-center mt-md-0 mt-2">
+							<div class="row">
+								<div class="offset-xl-6 offset-lg-4">
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header>
+  <div class="main-top">
+			<div class="container">
+				<div class="header d-md-flex justify-content-between align-items-center py-3">
+					<!-- logo -->
+					<div id="logo">
+						<h1>
+							<a href="#">
+								<span class="logo-sp">EUP</span>
+							</a>
+						</h1>
+					</div>
+					<!-- //logo -->
+					<!-- nav -->
+					<div class="nav_w3ls">
+						<nav>
+							<label for="drop" class="toggle">Menu</label>
+							<input type="checkbox" id="drop" />
+							<ul class="menu">
+								<li><a href="{{ url_for('home') }}" class="active">Home</a></li>
+								<li class="mx-lg-4 mx-md-3 my-md-0 my-2"> <a href="{{ url_for('Instruction') }}">Instruction</a></li>
+								<li class="mx-lg-4 mx-md-3 my-md-0 my-2">
+									<!-- First Tier Drop Down -->
+									<label for="drop-2" class="toggle toogle-2">Dropdown <span class="fa fa-angle-down" aria-hidden="true"></span>
+									</label>
+									<a href="#">Tools <span class="fa fa-angle-down" aria-hidden="true"></span></a>
+									<input type="checkbox" id="drop-2" />
+									<ul>
+										<li><a href="{{ url_for('upload.upload') }}" class="drop-text">Online Upload Analyze</a></li>
+                                        <li><a href="{{ url_for('shap_upload.upload_file') }}" class="drop-text">SHAP visualization</a></li>
+									</ul>
+								</li>
+								<li><a href="{{ url_for('Contact') }}">Contact Us</a></li>
+							</ul>
+						</nav>
+					</div>
+
+					<!-- //nav -->
+				</div>
+                </div>
+	<!-- //main -->
+    <!-- banner -->
+      <div class="breadcrumb-agile py-1">
+		<ol class="breadcrumb m-0">
+			<li class="breadcrumb-item">
+				<a href="{{ url_for('home') }}">Home</a>
+			</li>
+{#			<li class="breadcrumb-item active" aria-current="page">Contact Us</li>#}
+		</ol>
+	</div>
+		</div>
+
+    <a class="switcher-icon" role="button" onclick="tooggleSidebar()">
+      <i class="bi bi-gear-fill spin"></i>
+    </a>
+
+
+    <section id="banner" class="banner7 mt-2 mt-lg-5 bg-white">
+      <div class="container">
+        <div class="row align-items-center justify-content-center gap-y-25">
+          <div class="col-lg-8 col-12">
+            <h1>ESM2 Ubiquitination <span style="color: orangered;">prediction</span></h1>
+            <p class="mb-0"> EUP (ESM2 based ubiquitination sites prediction protocol) performs well across several species.
+                Through rigorous experiments and evaluations on various processed datasets and different species.</p>
+            <a href="{{ url_for('upload.upload') }}" class="btn btn-primary my-3">
+  <i class="fa fa-upload" style="font-size: 3rem;"></i> Start Online Analysis and Prediction Now
+</a>
+          </div>
+          <div class="col-lg-4 col-12">
+            <img src="static/images/label.jpg" alt="Digital Host | Web Hosting Templates, WHMCS Themes" class="img-fluid" style="width: 350px;">
+          </div>
+        </div>
+      </div>
+    </section>
+    <main>
+      <section class="features5">
+   <div class="container">
+      <div class="row justify-content-center">
+         <div class="section-header">
+         <h2 class="text-center">We provide</h2>
+      </div>
+      </div>
+      <div class="row align-items-stretch justify-content-center gap-y-25">
+         <div class="col-lg-4 col-md-6 col-12">
+            <div class="features5-bg-sec-color p-3 p-lg-4 h-100">
+               <div class="feature-style-one-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 512 512"><path d="M495.9 166.6c3.2 8.7 .5 18.4-6.4 24.6l-43.3 39.4c1.1 8.3 1.7 16.8 1.7 25.4s-.6 17.1-1.7 25.4l43.3 39.4c6.9 6.2 9.6 15.9 6.4 24.6c-4.4 11.9-9.7 23.3-15.8 34.3l-4.7 8.1c-6.6 11-14 21.4-22.1 31.2c-5.9 7.2-15.7 9.6-24.5 6.8l-55.7-17.7c-13.4 10.3-28.2 18.9-44 25.4l-12.5 57.1c-2 9.1-9 16.3-18.2 17.8c-13.8 2.3-28 3.5-42.5 3.5s-28.7-1.2-42.5-3.5c-9.2-1.5-16.2-8.7-18.2-17.8l-12.5-57.1c-15.8-6.5-30.6-15.1-44-25.4L83.1 425.9c-8.8 2.8-18.6 .3-24.5-6.8c-8.1-9.8-15.5-20.2-22.1-31.2l-4.7-8.1c-6.1-11-11.4-22.4-15.8-34.3c-3.2-8.7-.5-18.4 6.4-24.6l43.3-39.4C64.6 273.1 64 264.6 64 256s.6-17.1 1.7-25.4L22.4 191.2c-6.9-6.2-9.6-15.9-6.4-24.6c4.4-11.9 9.7-23.3 15.8-34.3l4.7-8.1c6.6-11 14-21.4 22.1-31.2c5.9-7.2 15.7-9.6 24.5-6.8l55.7 17.7c13.4-10.3 28.2-18.9 44-25.4l12.5-57.1c2-9.1 9-16.3 18.2-17.8C227.3 1.2 241.5 0 256 0s28.7 1.2 42.5 3.5c9.2 1.5 16.2 8.7 18.2 17.8l12.5 57.1c15.8 6.5 30.6 15.1 44 25.4l55.7-17.7c8.8-2.8 18.6-.3 24.5 6.8c8.1 9.8 15.5 20.2 22.1 31.2l4.7 8.1c6.1 11 11.4 22.4 15.8 34.3zM256 336a80 80 0 1 0 0-160 80 80 0 1 0 0 160z"></path></svg>
+               </div>
+               <div class="numbring">
+                  <h3>01</h3>
+                </div>
+            <div>
+               <h4>Online Prediction</h4>
+               <p>Users only need to provide the sequence, and we can offer high-performance ubiquitination site prediction.</p>
+            </div>
+         </div>
+      </div>
+      <div class="col-lg-4 col-md-6 col-12">
+            <div class="features5-bg-pri-color p-3 p-lg-4 h-100">
+               <div class="feature-style-one-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 448 512"><path d="M64 32C28.7 32 0 60.7 0 96V416c0 35.3 28.7 64 64 64H384c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64H64zM384 160c0 35.3-28.7 64-64 64c-15.4 0-29.5-5.4-40.6-14.5L194.1 256l85.3 46.5c11-9.1 25.2-14.5 40.6-14.5c35.3 0 64 28.7 64 64s-28.7 64-64 64s-64-28.7-64-64c0-2.5 .1-4.9 .4-7.3L174.5 300c-11.7 12.3-28.2 20-46.5 20c-35.3 0-64-28.7-64-64s28.7-64 64-64c18.3 0 34.8 7.7 46.5 20l81.9-44.7c-.3-2.4-.4-4.9-.4-7.3c0-35.3 28.7-64 64-64s64 28.7 64 64z"></path></svg>
+               </div>
+               <div class="numbring">
+                  <h3>02</h3>
+                </div>
+            <div>
+               <h4>Advanced model</h4>
+               <p>Based on strict cleaned datasets and ESM2 lysine site feature,EUP can perform well across several species</p>
+            </div>
+         </div>
+      </div>
+      <div class="col-lg-4 col-md-6 col-12">
+            <div class="features5-bg-sec-color p-3 p-lg-4 h-100">
+               <div class="feature-style-one-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 512 512"><path d="M512 80c0 18-14.3 34.6-38.4 48c-29.1 16.1-72.5 27.5-122.3 30.9c-3.7-1.8-7.4-3.5-11.3-5C300.6 137.4 248.2 128 192 128c-8.3 0-16.4 .2-24.5 .6l-1.1-.6C142.3 114.6 128 98 128 80c0-44.2 86-80 192-80S512 35.8 512 80zM160.7 161.1c10.2-.7 20.7-1.1 31.3-1.1c62.2 0 117.4 12.3 152.5 31.4C369.3 204.9 384 221.7 384 240c0 4-.7 7.9-2.1 11.7c-4.6 13.2-17 25.3-35 35.5c0 0 0 0 0 0c-.1 .1-.3 .1-.4 .2l0 0 0 0c-.3 .2-.6 .3-.9 .5c-35 19.4-90.8 32-153.6 32c-59.6 0-112.9-11.3-148.2-29.1c-1.9-.9-3.7-1.9-5.5-2.9C14.3 274.6 0 258 0 240c0-34.8 53.4-64.5 128-75.4c10.5-1.5 21.4-2.7 32.7-3.5zM416 240c0-21.9-10.6-39.9-24.1-53.4c28.3-4.4 54.2-11.4 76.2-20.5c16.3-6.8 31.5-15.2 43.9-25.5V176c0 19.3-16.5 37.1-43.8 50.9c-14.6 7.4-32.4 13.7-52.4 18.5c.1-1.8 .2-3.5 .2-5.3zm-32 96c0 18-14.3 34.6-38.4 48c-1.8 1-3.6 1.9-5.5 2.9C304.9 404.7 251.6 416 192 416c-62.8 0-118.6-12.6-153.6-32C14.3 370.6 0 354 0 336V300.6c12.5 10.3 27.6 18.7 43.9 25.5C83.4 342.6 135.8 352 192 352s108.6-9.4 148.1-25.9c7.8-3.2 15.3-6.9 22.4-10.9c6.1-3.4 11.8-7.2 17.2-11.2c1.5-1.1 2.9-2.3 4.3-3.4V304v5.7V336zm32 0V304 278.1c19-4.2 36.5-9.5 52.1-16c16.3-6.8 31.5-15.2 43.9-25.5V272c0 10.5-5 21-14.9 30.9c-16.3 16.3-45 29.7-81.3 38.4c.1-1.7 .2-3.5 .2-5.3zM192 448c56.2 0 108.6-9.4 148.1-25.9c16.3-6.8 31.5-15.2 43.9-25.5V432c0 44.2-86 80-192 80S0 476.2 0 432V396.6c12.5 10.3 27.6 18.7 43.9 25.5C83.4 438.6 135.8 448 192 448z"></path></svg>
+               </div>
+            <div>
+               <h4>High-quality results</h4>
+               <p>We provide premium, high-precision Excel spreadsheets containing advanced feature extractions derived from ESM2, complemented by detailed visualizations of ubiquitination results and SHAP analyses, all available for seamless user download.</p>
+            </div>
+            <div class="numbring">
+                  <h3>03</h3>
+                </div>
+         </div>
+      </div>
+      </div>
+   </div>
+</section>
+    <section class="features3">
+   <div class="container">
+      <!-- <div class="section-header">
+         <h2 class="text-center">Free Migrate</h2>
+      </div> -->
+
+   </div>
+</section>
+<section class="features11">
+   <div class="container">
+      <div class="row">
+                  <div class="col-md-8 col-12 m-auto">
+                     <div class="section-header">
+                        <h2 class="text-center">Four models are available to choose from on GitHub</h2>
+                     </div>
+                  </div>
+               </div>
+      <div class="row justify-content-center align-items-stretch gap-y-25">
+         <div class="col-lg-6">
+  <div class="card-style-one p-3 p-lg-4 h-100">
+    <div class="ms-0 ms-lg-3 mt-2 mt-lg-0">
+      <h4><a href="https://github.com/EUP-laboratory/ESM2-Ubiquitination-Prediction/tree/main/Model/DNNLinerModel" style="color: black;" target="_blank">DNNLinearModel</a></h4>
+      <p></p>
+    </div>
+  </div>
+</div>
+         <div class="col-lg-6">
+            <div class="card-style-one p-3 p-lg-4 h-100">
+{#               <div class="feature-style-one-icon">#}
+{#                  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 576 512"><path d="M0 96C0 60.7 28.7 32 64 32H512c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V96zM128 288a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm32-128a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM128 384a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm96-248c-13.3 0-24 10.7-24 24s10.7 24 24 24H448c13.3 0 24-10.7 24-24s-10.7-24-24-24H224zm0 96c-13.3 0-24 10.7-24 24s10.7 24 24 24H448c13.3 0 24-10.7 24-24s-10.7-24-24-24H224zm0 96c-13.3 0-24 10.7-24 24s10.7 24 24 24H448c13.3 0 24-10.7 24-24s-10.7-24-24-24H224z"></path></svg>#}
+{#<span class="dots"><i class="dot dot1"></i><i class="dot dot2"></i><i class="dot dot3"></i></span>#}
+{#               </div>#}
+               <div class="ms-0 ms-lg-3 mt-2 mt-lg-0">
+                  <h4><a href="https://github.com/EUP-laboratory/ESM2-Ubiquitination-Prediction/tree/main/Model/ResDNNModel" style="color: black;" target="_blank">ResDNNModel</a></h4>
+                  <p></p>
+               </div>
+            </div>
+         </div>
+                  <div class="col-lg-6">
+            <div class="card-style-one p-3 p-lg-4 h-100">
+{#               <div class="feature-style-one-icon">#}
+{#                  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 512 512"><path d="M404.2 309.5L383.1 344h42.3l-21.1-34.5zM371.4 256l-54-88H194.6l-54 88 54 88H317.4l54-88zm65.7 0l53.4 87c3.6 5.9 5.5 12.7 5.5 19.6c0 20.7-16.8 37.4-37.4 37.4H348.7l-56.2 91.5C284.8 504.3 270.9 512 256 512s-28.8-7.7-36.6-20.5L163.3 400H53.4C32.8 400 16 383.2 16 362.6c0-6.9 1.9-13.7 5.5-19.6l53.4-87L21.5 169c-3.6-5.9-5.5-12.7-5.5-19.6C16 128.8 32.8 112 53.4 112H163.3l56.2-91.5C227.2 7.7 241.1 0 256 0s28.8 7.7 36.6 20.5L348.7 112H458.6c20.7 0 37.4 16.8 37.4 37.4c0 6.9-1.9 13.7-5.5 19.6l-53.4 87zm-54-88l21.1 34.5L425.4 168H383.1zM283 112L256 68l-27 44h54zM128.9 168H86.6l21.1 34.5L128.9 168zM107.8 309.5L86.6 344h42.3l-21.1-34.5zM229 400l27 44 27-44H229z"></path></svg>#}
+{#<span class="dots"><i class="dot dot1"></i><i class="dot dot2"></i><i class="dot dot3"></i></span>#}
+{#               </div>#}
+               <div class="ms-0 ms-lg-3 mt-2 mt-lg-0">
+                  <h4><a href="https://github.com/EUP-laboratory/ESM2-Ubiquitination-Prediction/tree/main/Model/cVAE_DNNLinerModel" style="color: black;" target="_blank">cVAE_DNNLinearModel</a></h4>
+                  <p></p>
+               </div>
+            </div>
+         </div>
+                           <div class="col-lg-6">
+            <div class="card-style-one p-3 p-lg-4 h-100">
+{#               <div class="feature-style-one-icon">#}
+{#                  <svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 512 512"><path d="M495.9 166.6c3.2 8.7 .5 18.4-6.4 24.6l-43.3 39.4c1.1 8.3 1.7 16.8 1.7 25.4s-.6 17.1-1.7 25.4l43.3 39.4c6.9 6.2 9.6 15.9 6.4 24.6c-4.4 11.9-9.7 23.3-15.8 34.3l-4.7 8.1c-6.6 11-14 21.4-22.1 31.2c-5.9 7.2-15.7 9.6-24.5 6.8l-55.7-17.7c-13.4 10.3-28.2 18.9-44 25.4l-12.5 57.1c-2 9.1-9 16.3-18.2 17.8c-13.8 2.3-28 3.5-42.5 3.5s-28.7-1.2-42.5-3.5c-9.2-1.5-16.2-8.7-18.2-17.8l-12.5-57.1c-15.8-6.5-30.6-15.1-44-25.4L83.1 425.9c-8.8 2.8-18.6 .3-24.5-6.8c-8.1-9.8-15.5-20.2-22.1-31.2l-4.7-8.1c-6.1-11-11.4-22.4-15.8-34.3c-3.2-8.7-.5-18.4 6.4-24.6l43.3-39.4C64.6 273.1 64 264.6 64 256s.6-17.1 1.7-25.4L22.4 191.2c-6.9-6.2-9.6-15.9-6.4-24.6c4.4-11.9 9.7-23.3 15.8-34.3l4.7-8.1c6.6-11 14-21.4 22.1-31.2c5.9-7.2 15.7-9.6 24.5-6.8l55.7 17.7c13.4-10.3 28.2-18.9 44-25.4l12.5-57.1c2-9.1 9-16.3 18.2-17.8C227.3 1.2 241.5 0 256 0s28.7 1.2 42.5 3.5c9.2 1.5 16.2 8.7 18.2 17.8l12.5 57.1c15.8 6.5 30.6 15.1 44 25.4l55.7-17.7c8.8-2.8 18.6-.3 24.5 6.8c8.1 9.8 15.5 20.2 22.1 31.2l4.7 8.1c6.1 11 11.4 22.4 15.8 34.3zM256 336a80 80 0 1 0 0-160 80 80 0 1 0 0 160z"></path></svg>#}
+{#<span class="dots"><i class="dot dot1"></i><i class="dot dot2"></i><i class="dot dot3"></i></span>#}
+{#               </div>#}
+               <div class="ms-0 ms-lg-3 mt-2 mt-lg-0">
+                  <h4><a href="https://github.com/EUP-laboratory/ESM2-Ubiquitination-Prediction/tree/main/Model/cVAE_ResDNNModel" style="color: black;" target="_blank">cVAE_ResDNNModel</a></h4>
+                  <p></p>
+               </div>
+            </div>
+         </div>
+      </div>
+   </div>
+</section>
+
+
+    </main>
+
+<div class="col-lg-7 w3ls_footer_grid1_left text-lg-left text-center">
+					<p>ESM2 Ubiquitination Prediction.</p>
+				</div>
+
+    
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center">
+      <i class="bi bi-airplane-engines"></i>
+    </a>
+    
+    <script src="static/js/jquery-3.2.1.js"></script>
+    <script src="static/js/bootstrap.bundle.min.js"></script>
+    <script src="static/js/swiper-bundle.min.js"></script>
+    <script src="static/js/purecounter_vanilla.js"></script>
+    <script src="static/js/main1.js"></script>
+    <script src="static/js/aos.js"></script>
+    <script src="static/js/vanilla-tilt.min.js"></script>
+    <script src="static/js/cookies1.js"></script>
+    <script src="static/js/custom-switcher1.js"></script>
+    <script src="static/js/styleswitch1.js"></script>
+    <script src="static/js/jquery.cookie.js"></script>
+    <script src="static/js/isotope.pkgd.js"></script>
+    <script src="static/js/isotope.pkgd.min.js"></script>
+  </body>
+</html>
